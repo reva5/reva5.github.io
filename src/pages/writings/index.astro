@@ -1,0 +1,48 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+
+const posts = (await getCollection('writings', ({ data }) => !data.draft)).sort(
+  (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
+);
+
+function formatDate(date: Date) {
+  return date.toLocaleDateString('en-US', {
+    year: 'numeric',
+    month: 'short',
+    day: 'numeric',
+    timeZone: 'UTC',
+  });
+}
+---
+
+<BaseLayout title="Writings" description="Notes and essays — math and otherwise.">
+  <header class="page-intro">
+    <h1>Writings</h1>
+    <p>
+      Short notes and essays. Sample posts are included for structure; replace
+      them with Rodrigo’s real pieces.
+    </p>
+  </header>
+
+  <ul class="list">
+    {
+      posts.map((post, index) => (
+        <li class="list-item" style={`animation-delay: ${index * 80}ms`}>
+          <h3>
+            <a href={`/writings/${post.id}/`}>{post.data.title}</a>
+          </h3>
+          <p>{post.data.description}</p>
+          <div class="meta">
+            <time datetime={post.data.pubDate.toISOString()}>
+              {formatDate(post.data.pubDate)}
+            </time>
+            {post.data.tags.map((tag) => (
+              <span class="tag">{tag}</span>
+            ))}
+          </div>
+        </li>
+      ))
+    }
+  </ul>
+</BaseLayout>

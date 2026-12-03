@@ -1,0 +1,40 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { projects } from '../data/site';
+---
+
+<BaseLayout title="Projects" description="Selected projects and tools.">
+  <header class="page-intro">
+    <h1>Projects</h1>
+    <p>Selected software and experiments. Simikuna lives as a project Pages site.</p>
+  </header>
+
+  <ul class="list">
+    {
+      projects.map((project, index) => (
+        <li class="list-item" style={`animation-delay: ${index * 80}ms`}>
+          <h3>{project.title}</h3>
+          <p>{project.blurb}</p>
+          <div class="meta">
+            {project.tags.map((tag) => (
+              <span class="tag">{tag}</span>
+            ))}
+            {project.href && (
+              <a href={project.href} target="_blank" rel="noopener noreferrer">
+                Live site
+              </a>
+            )}
+            {project.repo && (
+              <a href={project.repo} target="_blank" rel="noopener noreferrer">
+                GitHub
+              </a>
+            )}
+          </div>
+          {!project.href && !project.repo && (
+            <span class="placeholder">Add links when ready</span>
+          )}
+        </li>
+      ))
+    }
+  </ul>
+</BaseLayout>

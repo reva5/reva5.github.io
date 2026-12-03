@@ -1,0 +1,32 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { site } from '../data/site';
+---
+
+<BaseLayout title="Contact" description={`How to reach ${site.name}.`}>
+  <header class="page-intro">
+    <h1>Contact</h1>
+    <p>Email, GitHub, or LinkedIn.</p>
+  </header>
+
+  <ul class="contact-list">
+    <li>
+      <span>Email (institutional)</span>
+      <a href={`mailto:${site.email}`}>{site.email}</a>
+    </li>
+    <li>
+      <span>Email (personal)</span>
+      <a href={`mailto:${site.emailPersonal}`}>{site.emailPersonal}</a>
+    </li>
+    <li>
+      <span>GitHub</span>
+      <a href={site.github}>{site.githubHandle}</a>
+    </li>
+    <li>
+      <span>LinkedIn</span>
+      <a href={site.linkedin} target="_blank" rel="noopener noreferrer">
+        linkedin.com/in/rodrigo-vega-ayllon
+      </a>
+    </li>
+  </ul>
+</BaseLayout>
