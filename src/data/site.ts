@@ -1,11 +1,9 @@
 /**
  * Site-wide content. Edit this file (and Markdown under src/content/)
  * for most bio, contact, research, and project updates.
- *
- * Do not treat placeholder strings as confirmed facts until Rodrigo says so.
  */
 
-/** Preferred surname spelling — default ASCII; set to 'Ayllón' if he chooses the accent. */
+/** Surname spelling confirmed: Ayllon (no accent). */
 export const surname = 'Ayllon';
 
 export const site = {
@@ -13,15 +11,14 @@ export const site = {
   shortName: `Rodrigo Vega ${surname}`,
   tagline:
     'Mathematics · computation · language — building careful tools and clear ideas.',
-  // Confirmed only: GitHub handle. Email / LinkedIn / affiliation await Rodrigo.
-  email: null as string | null,
-  emailNote: 'PLACEHOLDER — public email not confirmed yet',
+  /** Institutional — primary mailto when a single address is needed. */
+  email: 'rodrigo.e.vega.ayllon.27@dartmouth.edu',
+  emailPersonal: 'rodrigovayllon@hotmail.com',
   github: 'https://github.com/reva5',
   githubHandle: 'reva5',
-  linkedin: null as string | null,
-  linkedinNote: 'PLACEHOLDER — LinkedIn URL needed',
-  location: null as string | null,
-  locationNote: 'PLACEHOLDER — affiliation / role not confirmed',
+  linkedin: 'https://www.linkedin.com/in/rodrigo-vega-ayllon/',
+  location: 'Dartmouth College',
+  locationLine: 'Studying at Dartmouth College.',
   siteUrl: 'https://reva5.github.io',
 };
 
@@ -78,10 +75,10 @@ export const cv = {
       heading: 'Education',
       items: [
         {
-          role: '[PLACEHOLDER role / degree]',
-          org: '[PLACEHOLDER institution]',
+          role: 'Undergraduate student',
+          org: 'Dartmouth College',
           when: '[PLACEHOLDER years]',
-          detail: '[PLACEHOLDER] Concentration or notes.',
+          detail: '[PLACEHOLDER] Degree / concentration.',
         },
       ],
     },

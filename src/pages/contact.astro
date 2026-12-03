@@ -6,19 +6,17 @@ import { site } from '../data/site';
 <BaseLayout title="Contact" description={`How to reach ${site.name}.`}>
   <header class="page-intro">
     <h1>Contact</h1>
-    <p>GitHub is public. Email and LinkedIn wait on confirmed details.</p>
+    <p>Email, GitHub, or LinkedIn.</p>
   </header>
 
   <ul class="contact-list">
     <li>
-      <span>Email</span>
-      {
-        site.email ? (
-          <a href={`mailto:${site.email}`}>{site.email}</a>
-        ) : (
-          <em class="placeholder">{site.emailNote}</em>
-        )
-      }
+      <span>Email (institutional)</span>
+      <a href={`mailto:${site.email}`}>{site.email}</a>
+    </li>
+    <li>
+      <span>Email (personal)</span>
+      <a href={`mailto:${site.emailPersonal}`}>{site.emailPersonal}</a>
     </li>
     <li>
       <span>GitHub</span>
@@ -26,13 +24,9 @@ import { site } from '../data/site';
     </li>
     <li>
       <span>LinkedIn</span>
-      {
-        site.linkedin ? (
-          <a href={site.linkedin}>Profile</a>
-        ) : (
-          <em class="placeholder">{site.linkedinNote}</em>
-        )
-      }
+      <a href={site.linkedin} target="_blank" rel="noopener noreferrer">
+        linkedin.com/in/rodrigo-vega-ayllon
+      </a>
     </li>
   </ul>
 </BaseLayout>

@@ -17,25 +17,15 @@ import { site } from '../data/site';
   <section class="section">
     <h2>About</h2>
     <p>
-      [PLACEHOLDER] Short intro. Example scaffold only — not confirmed bio:
-      interests in mathematics, software, and language tools such as <a href="https://reva5.github.io/simikuna/">Simikuna</a>.
-    </p>
-    <p>
-      [PLACEHOLDER] Replace with Rodrigo’s preferred bio: academic focus,
-      current roles, and what this site is for.
+      [PLACEHOLDER] Preferred bio still needed — academic focus, interests, and
+      what this site is for. Project link for now:
+      <a href="https://reva5.github.io/simikuna/">Simikuna</a>.
     </p>
     <span class="placeholder">Bio copy needed</span>
   </section>
 
   <section class="section">
     <h2>Currently</h2>
-    <p>
-      {
-        site.location
-          ? `Based around ${site.location}. Exploring research questions and building small, maintainable tools.`
-          : '[PLACEHOLDER] Current affiliation, role, or focus — awaiting confirmation.'
-      }
-    </p>
-    <span class="placeholder">{site.locationNote}</span>
+    <p>{site.locationLine}</p>
   </section>
 </BaseLayout>
