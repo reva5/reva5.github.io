@@ -76,8 +76,8 @@ export const projects = [
 ];
 
 export const cv = {
-  pdfHref: null as string | null,
-  pdfNote: 'PLACEHOLDER — drop a CV PDF in public/cv.pdf and link it here',
+  pdfHref: '/cv.pdf' as string | null,
+  pdfNote: 'Download the PDF for the full CV.',
   sections: [
     {
       heading: 'Education',
