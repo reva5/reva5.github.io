@@ -189,6 +189,17 @@ img {
   font-size: 0.85rem;
 }
 
+.site-footer__credit {
+  flex: 1 0 100%;
+  margin: 0.15rem 0 0;
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  color: color-mix(in srgb, var(--ink-muted) 72%, transparent);
+}
+
 .hero {
   padding: 3.5rem 0 2.75rem;
   animation: rise 700ms var(--ease) both;
