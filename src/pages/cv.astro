@@ -1,0 +1,41 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { cv, site } from '../data/site';
+---
+
+<BaseLayout title="CV" description={`Curriculum vitae for ${site.name}.`}>
+  <header class="page-intro">
+    <h1>CV</h1>
+    <p>A concise outline. Prefer a downloadable PDF for applications.</p>
+    <div class="hero__actions" style="margin-top: 1.25rem;">
+      {
+        cv.pdfHref ? (
+          <a class="btn" href={cv.pdfHref}>
+            Download PDF
+          </a>
+        ) : (
+          <span class="placeholder">{cv.pdfNote}</span>
+        )
+      }
+      <a class="btn btn--ghost" href="/contact/">Contact</a>
+    </div>
+  </header>
+
+  {
+    cv.sections.map((section) => (
+      <section class="cv-block">
+        <h2>{section.heading}</h2>
+        {section.items.map((item) => (
+          <div class="cv-row">
+            <div class="cv-when">{item.when || '—'}</div>
+            <div>
+              <p class="cv-role">{item.role}</p>
+              {item.org && <p class="cv-org">{item.org}</p>}
+              {item.detail && <p class="cv-detail">{item.detail}</p>}
+            </div>
+          </div>
+        ))}
+      </section>
+    ))
+  }
+</BaseLayout>

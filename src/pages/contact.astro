@@ -1,0 +1,38 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { site } from '../data/site';
+---
+
+<BaseLayout title="Contact" description={`How to reach ${site.name}.`}>
+  <header class="page-intro">
+    <h1>Contact</h1>
+    <p>GitHub is public. Email and LinkedIn wait on confirmed details.</p>
+  </header>
+
+  <ul class="contact-list">
+    <li>
+      <span>Email</span>
+      {
+        site.email ? (
+          <a href={`mailto:${site.email}`}>{site.email}</a>
+        ) : (
+          <em class="placeholder">{site.emailNote}</em>
+        )
+      }
+    </li>
+    <li>
+      <span>GitHub</span>
+      <a href={site.github}>{site.githubHandle}</a>
+    </li>
+    <li>
+      <span>LinkedIn</span>
+      {
+        site.linkedin ? (
+          <a href={site.linkedin}>Profile</a>
+        ) : (
+          <em class="placeholder">{site.linkedinNote}</em>
+        )
+      }
+    </li>
+  </ul>
+</BaseLayout>

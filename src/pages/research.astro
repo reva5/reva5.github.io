@@ -1,0 +1,35 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { research } from '../data/site';
+---
+
+<BaseLayout title="Research" description="Research interests and notes.">
+  <header class="page-intro">
+    <h1>Research</h1>
+    <p>
+      Themes, notes, and work in progress. Entries below are scaffolds until
+      real abstracts and links are added.
+    </p>
+  </header>
+
+  <ul class="list">
+    {
+      research.map((item, index) => (
+        <li class="list-item" style={`animation-delay: ${index * 80}ms`}>
+          <h3>{item.title}</h3>
+          <p>{item.blurb}</p>
+          {item.status === 'placeholder' && (
+            <span class="placeholder">Replace with real research entry</span>
+          )}
+          {item.links.length > 0 && (
+            <div class="meta">
+              {item.links.map((link) => (
+                <a href={link.href}>{link.label}</a>
+              ))}
+            </div>
+          )}
+        </li>
+      ))
+    }
+  </ul>
+</BaseLayout>
