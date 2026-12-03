@@ -28,6 +28,7 @@ npm run build
 | Writings (add a `.md` file; `$...$` / `$$...$$` for math) | `src/content/writings/` |
 | Global styles / palette | `src/styles/global.css` |
 | CV PDF (optional) | `public/cv.pdf` then set `cv.pdfHref` in `src/data/site.ts` |
+| Home portrait photo | Currently hidden. In `src/data/site.ts` set `showPortrait: true` to show it. Optional: drop `public/images/portrait.jpg` and set `portrait: '/images/portrait.jpg'` (placeholder SVG is already at `public/images/portrait.svg`) |
 
 Writings frontmatter: `title`, `description`, `pubDate`, `tags`, optional `draft`.
 
