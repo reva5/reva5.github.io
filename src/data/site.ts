@@ -21,9 +21,11 @@ export const site = {
   locationLine: 'Studying at Dartmouth College.',
   siteUrl: 'https://reva5.github.io',
   /**
-   * Home hero portrait. Replace public/images/portrait.svg with your photo
-   * (e.g. public/images/portrait.jpg) and update this path to match.
+   * Home hero portrait (off for now). Flip `showPortrait` to true when ready.
+   * Replace public/images/portrait.svg with your photo (e.g. portrait.jpg)
+   * and update `portrait` to match.
    */
+  showPortrait: false,
   portrait: '/images/portrait.svg',
   portraitAlt: 'Portrait of Rodrigo Vega Ayllon',
 };

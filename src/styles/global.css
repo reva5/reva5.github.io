@@ -190,12 +190,15 @@ img {
 }
 
 .hero {
+  padding: 3.5rem 0 2.75rem;
+  animation: rise 700ms var(--ease) both;
+}
+
+.hero--with-portrait {
   display: grid;
   grid-template-columns: minmax(0, 1.35fr) minmax(11rem, 15.5rem);
   align-items: center;
   gap: 2rem 2.75rem;
-  padding: 3.5rem 0 2.75rem;
-  animation: rise 700ms var(--ease) both;
 }
 
 .hero__copy {
@@ -547,9 +550,12 @@ img {
   }
 
   .hero {
+    padding-top: 2rem;
+  }
+
+  .hero--with-portrait {
     grid-template-columns: 1fr;
     gap: 1.75rem;
-    padding-top: 2rem;
   }
 
   .hero__portrait {

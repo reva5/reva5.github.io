@@ -1,10 +1,12 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { site } from '../data/site';
+
+const showPortrait = site.showPortrait;
 ---
 
 <BaseLayout description={site.tagline}>
-  <section class="hero" aria-label="About">
+  <section class:list={['hero', showPortrait && 'hero--with-portrait']} aria-label="About">
     <div class="hero__copy">
       <h1 class="hero__name">{site.name}</h1>
       <p class="hero__tagline">{site.tagline}</p>
@@ -14,17 +16,21 @@ import { site } from '../data/site';
         <a class="btn btn--ghost" href="/writings/">Writings</a>
       </div>
     </div>
-    <figure class="hero__portrait">
-      <img
-        src={site.portrait}
-        alt={site.portraitAlt}
-        width="320"
-        height="400"
-        loading="eager"
-        decoding="async"
-      />
-      <figcaption class="hero__portrait-caption">Portrait placeholder</figcaption>
-    </figure>
+    {
+      showPortrait && (
+        <figure class="hero__portrait">
+          <img
+            src={site.portrait}
+            alt={site.portraitAlt}
+            width="320"
+            height="400"
+            loading="eager"
+            decoding="async"
+          />
+          <figcaption class="hero__portrait-caption">Portrait placeholder</figcaption>
+        </figure>
+      )
+    }
   </section>
 
   <section class="section">
