@@ -28,6 +28,7 @@ npm run build
 | Writings (add a `.md` file; `$...$` / `$$...$$` for math) | `src/content/writings/` |
 | Global styles / palette | `src/styles/global.css` |
 | CV PDF (optional) | `public/cv.pdf` then set `cv.pdfHref` in `src/data/site.ts` |
+| Home portrait photo | Drop your image at `public/images/portrait.jpg` (or `.webp`), then set `portrait` in `src/data/site.ts` to `/images/portrait.jpg` (placeholder is `public/images/portrait.svg`) |
 
 Writings frontmatter: `title`, `description`, `pubDate`, `tags`, optional `draft`.
 
