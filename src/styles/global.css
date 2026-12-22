@@ -270,14 +270,6 @@ img {
     linear-gradient(155deg, var(--accent-soft) 0%, #e4eef3 55%, var(--line) 100%);
 }
 
-.hero__portrait-caption {
-  margin-top: 0.55rem;
-  color: var(--ink-muted);
-  font-size: 0.72rem;
-  letter-spacing: 0.01em;
-  line-height: 1.4;
-}
-
 .btn {
   display: inline-flex;
   align-items: center;
