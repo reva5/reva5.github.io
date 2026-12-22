@@ -219,9 +219,9 @@ img {
 
 .hero--with-portrait {
   display: grid;
-  grid-template-columns: minmax(0, 1.35fr) minmax(11rem, 15.5rem);
+  grid-template-columns: minmax(0, 1.35fr) minmax(13rem, 21.5rem);
   align-items: center;
-  gap: 2rem 2.75rem;
+  gap: 2rem 2.25rem;
 }
 
 .hero__copy {
@@ -256,7 +256,7 @@ img {
 .hero__portrait {
   margin: 0;
   justify-self: end;
-  width: min(100%, 15.5rem);
+  width: min(100%, 21.5rem);
 }
 
 .hero__portrait img {
@@ -268,14 +268,6 @@ img {
   border: 1px solid var(--line);
   background:
     linear-gradient(155deg, var(--accent-soft) 0%, #e4eef3 55%, var(--line) 100%);
-}
-
-.hero__portrait-caption {
-  margin-top: 0.55rem;
-  color: var(--ink-muted);
-  font-size: 0.72rem;
-  letter-spacing: 0.01em;
-  line-height: 1.4;
 }
 
 .btn {
@@ -630,7 +622,7 @@ img {
 
   .hero__portrait {
     justify-self: start;
-    width: min(100%, 12.5rem);
+    width: min(100%, 16rem);
   }
 
   .site-main {
