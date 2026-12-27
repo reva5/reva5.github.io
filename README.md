@@ -23,7 +23,8 @@ npm run build
 | What | Where |
 | --- | --- |
 | Surname (`Ayllon` / `Ayllón`), tagline, email, LinkedIn, research, projects, CV | `src/data/site.ts` |
-| About page copy | `src/pages/index.astro` |
+| Home page | `src/pages/index.astro` |
+| About page copy | `src/pages/about.astro` |
 | Research / Projects / CV / Contact shells | `src/pages/*.astro` |
 | Writings (add a `.md` file; `$...$` / `$$...$$` for math) | `src/content/writings/` |
 | Global styles / palette | `src/styles/global.css` |

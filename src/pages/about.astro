@@ -1,0 +1,21 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { site } from '../data/site';
+---
+
+<BaseLayout title="About" description={`About ${site.name}.`}>
+  <header class="page-intro">
+    <h1>About</h1>
+    <p>
+      [PLACEHOLDER] Preferred bio still needed — academic focus, interests, and
+      what this site is for. Project link for now:{' '}
+      <a href="https://reva5.github.io/simikuna/">Simikuna</a>.
+    </p>
+    <span class="placeholder">Bio copy needed</span>
+  </header>
+
+  <section class="section">
+    <h2>Currently</h2>
+    <p>{site.locationLine}</p>
+  </section>
+</BaseLayout>
