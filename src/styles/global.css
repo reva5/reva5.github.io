@@ -125,10 +125,8 @@ img {
   margin: 0 auto;
   padding: 1.35rem 0;
   display: flex;
-  flex-wrap: wrap;
   align-items: center;
-  justify-content: space-between;
-  gap: 0.5rem 1.5rem;
+  justify-content: flex-end;
   color: var(--ink-muted);
   font-size: 0.85rem;
 }
