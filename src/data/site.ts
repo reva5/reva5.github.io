@@ -20,14 +20,14 @@ export const site = {
   location: 'Dartmouth College',
   locationLine: 'Studying at Dartmouth College.',
   siteUrl: 'https://reva5.github.io',
-  /** Home hero portrait shown on the About page (`/`). */
+  /** Home hero portrait shown on the Home page (`/`). */
   showPortrait: true,
   portrait: '/images/portrait.jpg',
   portraitAlt: 'Portrait of Rodrigo Vega Ayllon',
 };
 
 export const nav = [
-  { href: '/', label: 'About' },
+  { href: '/about/', label: 'About' },
   { href: '/research/', label: 'Research' },
   { href: '/projects/', label: 'Projects' },
   { href: '/cv/', label: 'CV' },
