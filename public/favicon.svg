@@ -1,4 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <rect width="64" height="64" rx="8" fill="#1E1A17"/>
-  <path d="M18 44V20h8.2c6.4 0 10.3 3.5 10.3 9.1 0 5.7-3.9 9.2-10.3 9.2H24.6V44H18zm6.6-11.2h1.4c3.1 0 4.9-1.6 4.9-4.4s-1.8-4.3-4.9-4.3h-1.4v8.7zM40.2 44l7.2-24h6.4l7.2 24h-6.5l-1.2-4.4H48l-1.2 4.4h-6.6zm9.2-9.5h4.4l-2.2-8.1-2.2 8.1z" fill="#EFE3D8"/>
+  <path
+    fill-rule="evenodd"
+    clip-rule="evenodd"
+    d="M20 4H44V12H52V20H60V44H52V52H44V60H20V52H12V44H4V20H12V12H20V4ZM32 23A9 9 0 1 0 32 41A9 9 0 1 0 32 23Z"
+    fill="#A6573A"
+  />
+  <path
+    fill-rule="evenodd"
+    clip-rule="evenodd"
+    d="M25 10H39V17H47V25H54V39H47V47H39V54H25V47H17V39H10V25H17V17H25V10ZM32 23A9 9 0 1 0 32 41A9 9 0 1 0 32 23Z"
+    fill="#1E1A17"
+  />
+  <circle cx="32" cy="32" r="10" stroke="#EFE3D8" stroke-width="2.5" />
 </svg>
