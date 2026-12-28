@@ -299,6 +299,20 @@ img {
   border-bottom: 1px solid var(--line);
 }
 
+.list-item__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+  margin-bottom: 0.45rem;
+}
+
+.list-item__meta {
+  color: var(--ink-muted);
+  font-size: 0.84rem;
+}
+
 .list-item h3 {
   margin: 0 0 0.35rem;
   font-family: var(--font-display);
@@ -307,8 +321,13 @@ img {
   letter-spacing: -0.015em;
 }
 
+.list-item__head h3 {
+  margin: 0;
+}
+
 .list-item p {
   margin: 0;
+  max-width: var(--max);
   color: var(--ink-soft);
 }
 
@@ -321,12 +340,8 @@ img {
   font-size: 0.82rem;
 }
 
-.tag {
-  display: inline-block;
-  color: var(--accent-hover);
-  background: var(--accent-soft);
-  padding: 0.15rem 0.45rem;
-  border-radius: var(--radius);
+.empty-note {
+  color: var(--ink-muted);
 }
 
 .placeholder {

@@ -16,33 +16,31 @@ function formatDate(date: Date) {
 }
 ---
 
-<BaseLayout title="Writings" description="Notes and essays — math and otherwise.">
+<BaseLayout title="Writings" description="Articles and essays — math and otherwise.">
   <header class="page-intro">
     <h1>Writings</h1>
-    <p>
-      Short notes and essays. Sample posts are included for structure; replace
-      them with Rodrigo’s real pieces.
-    </p>
+    <p>Short articles and essays.</p>
   </header>
 
-  <ul class="list">
-    {
-      posts.map((post, index) => (
-        <li class="list-item" style={`animation-delay: ${index * 80}ms`}>
-          <h3>
-            <a href={`/writings/${post.id}/`}>{post.data.title}</a>
-          </h3>
-          <p>{post.data.description}</p>
-          <div class="meta">
-            <time datetime={post.data.pubDate.toISOString()}>
-              {formatDate(post.data.pubDate)}
-            </time>
-            {post.data.tags.map((tag) => (
-              <span class="tag">{tag}</span>
-            ))}
-          </div>
-        </li>
-      ))
-    }
-  </ul>
+  {
+    posts.length > 0 ? (
+      <ul class="list">
+        {posts.map((post, index) => (
+          <li class="list-item" style={`animation-delay: ${index * 80}ms`}>
+            <h3>
+              <a href={`/writings/${post.id}/`}>{post.data.title}</a>
+            </h3>
+            <p>{post.data.description}</p>
+            <div class="meta">
+              <time datetime={post.data.pubDate.toISOString()}>
+                {formatDate(post.data.pubDate)}
+              </time>
+            </div>
+          </li>
+        ))}
+      </ul>
+    ) : (
+      <p class="empty-note">Coming soon.</p>
+    )
+  }
 </BaseLayout>
