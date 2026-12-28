@@ -35,39 +35,55 @@ export const nav = [
   { href: '/contact/', label: 'Contact' },
 ] as const;
 
-export const research = [
+export type ResearchItem = {
+  title: string;
+  meta?: string;
+  blurb: string;
+  links?: { label: string; href: string }[];
+};
+
+export const research: ResearchItem[] = [
   {
-    title: 'Placeholder research theme',
+    title: 'Geometry of Embedding Spaces in Transformer Attention',
+    meta: 'Senior Honors Thesis · Fall 2026 – Present',
     blurb:
-      '[PLACEHOLDER] Short description of a research interest or ongoing project. Replace with Rodrigo’s real themes, papers, or notes.',
-    status: 'placeholder',
-    links: [] as { label: string; href: string }[],
-  },
-  {
-    title: 'Placeholder research theme (2)',
-    blurb:
-      '[PLACEHOLDER] Another research entry scaffold. Edit title and blurb, or remove.',
-    status: 'placeholder',
-    links: [] as { label: string; href: string }[],
+      'Advised by Prof. M. J. Latifi (Department of Mathematics, Dartmouth College). Investigating how the geometry of the embedding space (Euclidean, spherical, and hyperbolic) affects the dimension required to realize attention patterns in transformers, building on Latifi’s geometric model and extending it to weighted patterns and multiple layers.',
   },
 ];
 
-export const projects = [
+export type ProjectItem = {
+  title: string;
+  blurb: string;
+  stack: string;
+  when?: string;
+  href?: string;
+  repo?: string;
+};
+
+export const projects: ProjectItem[] = [
   {
-    title: 'Simikuna',
+    title: 'Two-Phase Simplex Solver',
+    stack: 'Python',
+    when: 'Dec 2024 – Jan 2025',
     blurb:
-      'Wordle spinoff in Quechua, focused on an educational experience — dictionary entries, customizable word length, and Andean-inspired design goals.',
-    href: 'https://reva5.github.io/simikuna/',
-    repo: 'https://github.com/reva5/simikuna',
-    tags: ['education', 'Quechua', 'TypeScript'],
+      'A command-line linear programming solver implementing the two-phase simplex method in exact arithmetic, with Bland’s rule for degenerate pivots and infeasibility detection. Validated against SciPy on adversarial benchmarks including Beale cycling and Klee–Minty cubes.',
+    repo: 'https://github.com/reva5/simplex',
   },
   {
-    title: 'Additional project',
+    title: 'TinySearchEngine',
+    stack: 'C',
+    when: 'Oct – Nov 2024',
     blurb:
-      '[PLACEHOLDER] Add another project — title, blurb, and links when ready.',
-    href: null as string | null,
-    repo: null as string | null,
-    tags: ['placeholder'],
+      'A search engine written from scratch in C comprising a web crawler, inverted-index indexer, and Boolean query processor achieving sub-millisecond queries over a 2,000-document corpus.',
+    repo: 'https://github.com/reva5/tse',
+  },
+  {
+    title: 'Simikuna',
+    stack: 'TypeScript',
+    blurb:
+      'A Quechua Wordle spinoff designed as an educational tool, featuring integrated dictionary entries, customizable word lengths, and an Andean-inspired interface.',
+    href: 'https://reva5.github.io/simikuna/',
+    repo: 'https://github.com/reva5/simikuna',
   },
 ];
 
