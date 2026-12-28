@@ -86,7 +86,6 @@ export type CvSection = {
 
 export const cv = {
   pdfHref: '/cv.pdf' as string | null,
-  pdfNote: 'Prefer the PDF for applications — it matches the on-page outline.',
   sections: [
     {
       heading: 'Education',
@@ -103,8 +102,8 @@ export const cv = {
       heading: 'Research Experience',
       items: [
         {
-          role: 'Independent research with Prof. M. J. Latifi',
-          org: 'Dartmouth College, Department of Mathematics · Hanover, NH',
+          role: 'Senior Honors Thesis (Advisor: Prof. M. J. Latifi)',
+          org: 'Department of Mathematics, Dartmouth College · Hanover, NH',
           when: 'Fall 2026 – Present',
           bullets: [
             'Studying how the geometry of the embedding space (Euclidean, spherical, hyperbolic) affects the dimension needed to realize attention patterns in transformers, building on Latifi’s geometric model, and extending the model to weighted patterns and multiple layers.',
@@ -156,7 +155,7 @@ export const cv = {
         {
           role: 'Citations for Meritorious Performance',
           detail:
-            'Math 22 Linear Algebra (Fall 2024); Math 54 Topology I (Fall 2025); Math 71 Algebra (Fall 2025); Math 81/111 Abstract Algebra (Winter 2026).',
+            'Math 22 Linear Algebra (Fall 2024); Math 54 Topology I (Fall 2025); Math 71 Algebra (Fall 2025); Math 81/111 Abstract Algebra (Winter 2026); Math 73/103 Metric Spaces & Measure Theory (Fall 2026).',
         },
         {
           role: 'Selected participant, KAUST Applied Mathematics School',
@@ -171,17 +170,12 @@ export const cv = {
         {
           role: 'Mathematics',
           detail:
-            'Abstract Algebra (field and Galois theory; cross-listed with graduate Math 111), Algebra (Honors), Algebraic Topology (cross-listed with graduate Math 114), Topology I, Real Analysis (Honors), Complex Analysis, Linear Algebra, Differential Equations, Probability (Math 87 reading course).',
+            'Linear & Multilinear Algebra (graduate, Math 101), Abstract Algebra (field and Galois theory; cross-listed with graduate Math 111), Algebra (Honors), Algebraic Topology (cross-listed with graduate Math 114), Metric Spaces & Measure Theory (cross-listed with graduate Math 103), Topology I, Real Analysis (Honors), Complex Analysis, Linear Algebra, Partial Differential Equations, Differential Equations, Probability (Math 87 reading course).',
         },
         {
           role: 'Computer Science',
           detail:
             'Algorithms, Machine Learning & Statistical Analysis, Deep Learning Robustness, Discrete Mathematics, Software Design & Implementation.',
-        },
-        {
-          role: 'In progress (Fall 2026)',
-          detail:
-            'Linear & Multilinear Algebra (graduate, Math 101), Metric Spaces & Measure Theory (cross-listed with graduate Math 103), Partial Differential Equations.',
         },
         {
           role: 'Planned (Winter 2027)',

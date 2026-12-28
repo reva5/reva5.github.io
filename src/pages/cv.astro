@@ -4,32 +4,23 @@ import { cv, site } from '../data/site';
 ---
 
 <BaseLayout title="CV" description={`Curriculum vitae for ${site.name}.`}>
-  <header class="page-intro">
-    <h1>CV</h1>
-    <p>
-      Selected education, research, and projects. The downloadable PDF is the
-      canonical version for applications.
-    </p>
+  <header class="page-intro page-intro--with-action">
+    <div>
+      <h1>CV</h1>
+      <p>Selected education, research, and projects.</p>
+    </div>
+    {
+      cv.pdfHref && (
+        <a
+          class="btn"
+          href={cv.pdfHref}
+          download="CV_Rodrigo_Vega_Ayllon.pdf"
+        >
+          Download PDF
+        </a>
+      )
+    }
   </header>
-
-  {
-    cv.pdfHref ? (
-      <aside class="cv-download" aria-label="Download CV">
-        <div>
-          <p class="cv-download__label">Curriculum vitae</p>
-          <p class="cv-download__note">{cv.pdfNote}</p>
-        </div>
-        <div class="cv-download__actions">
-          <a class="btn" href={cv.pdfHref} download>
-            Download PDF
-          </a>
-          <a class="btn btn--ghost" href="/contact/">Contact</a>
-        </div>
-      </aside>
-    ) : (
-      <p class="placeholder">{cv.pdfNote}</p>
-    )
-  }
 
   {
     cv.sections.map((section) => (
