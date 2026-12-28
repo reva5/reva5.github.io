@@ -6,16 +6,23 @@ import { site } from '../data/site';
 <BaseLayout title="About" description={`About ${site.name}.`}>
   <header class="page-intro">
     <h1>About</h1>
-    <p>
-      [PLACEHOLDER] Preferred bio still needed — academic focus, interests, and
-      what this site is for. Project link for now:{' '}
-      <a href="https://reva5.github.io/simikuna/">Simikuna</a>.
-    </p>
-    <span class="placeholder">Bio copy needed</span>
   </header>
 
-  <section class="section">
-    <h2>Currently</h2>
-    <p>{site.locationLine}</p>
-  </section>
+  <div class="prose">
+    <p>
+      Hi! I am a senior at Dartmouth College majoring in mathematics. My
+      overarching intellectual goal is developing a predictive, and ultimately
+      prescriptive, theory of deep learning: a framework from which we are
+      capable of deriving the behavior of AI models in all their complexity. You
+      can read about the ways in which I investigate this question in{' '}
+      <a href="/research/">Research</a>.
+    </p>
+    <p>
+      I am from Lima, Peru, passionate about the representation of Andean
+      cultures in all their diversity across technology. Check out Quechua
+      Wordle I did 4 years ago:{' '}
+      <a href="https://reva5.github.io/simikuna/">Simikuna</a>.
+    </p>
+    <p>Currently applying to math Ph.D. programs!</p>
+  </div>
 </BaseLayout>
